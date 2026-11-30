@@ -32,4 +32,4 @@ A 5-layer Apex-Ultra bot for the 4h BTC race: it blocks entries in chop, enters 
 
 ## Grade-local (dev window, driver process)
 
-- Pending first grade run.
+- Net PnL **+$11.669090**, 23 trades, win rate 9.09%, max drawdown 0.76%, 0 rejected, fee $2.369149 (2x fees: +$9.297248). Guardrails met. L1 regrade reproduced byte for byte.
